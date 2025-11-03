@@ -187,12 +187,7 @@ def main():
 
     print(f"\nWrote ranked candidates → {OUT_CSV}")
 
-    # Print top-N overall
-    print(f"\nTop {TOP_N_PRINT} candidates overall:")
-    top = sorted(all_rows, key=lambda x: x["score"])[:TOP_N_PRINT]
-    for t in top:
-        res_txt = "NA" if t["resolution"] is None else (f"{t['resolution']:.2f} Å" if isinstance(t["resolution"], (int,float)) else str(t["resolution"]))
-        print(f"  {t['pdb_id']}:{t['chain_id']}  {t['uniprot']}  res {res_txt}  cov {t['coverage']:.0%}  {t['experimental_method']}  score={t['score']}")
+
 
 if __name__ == "__main__":
     main()

@@ -67,12 +67,7 @@ def main():
     best_per_uniprot.to_csv(OUT_BEST, index=False)
     print(f"Wrote best-per-UniProt shortlist → {OUT_BEST} (n={len(best_per_uniprot)})")
 
-    # Console preview (top 10)
-    preview_cols = ["uniprot","pdb_id","chain_id","experimental_method","resolution","coverage","score"]
-    show = [c for c in preview_cols if c in best_per_uniprot.columns]
-    print("\nTop 10 shortlisted structures:")
-    print(best_per_uniprot[show].head(10).to_string(index=False))
-
+    
 
 if __name__ == "__main__":
     main()
