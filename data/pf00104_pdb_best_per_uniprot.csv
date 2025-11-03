@@ -1,0 +1,4 @@
+uniprot,pdb_id,chain_id,experimental_method,resolution,coverage,start,end,score,method_norm,is_xray
+O75469,9fzj,A,X-ray diffraction,1.6,0.703,130,434,0.418,x-ray diffraction,True
+P11473,8iqn,A,X-ray diffraction,1.639,0.717,118,423,0.418,x-ray diffraction,True
+P13631,6fx0,A,X-ray diffraction,1.9,1.0,1,454,0.27,x-ray diffraction,True
