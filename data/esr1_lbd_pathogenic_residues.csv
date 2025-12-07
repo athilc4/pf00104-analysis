@@ -1,0 +1,10 @@
+Residue,Helix_or_Region,Functional_Category
+364,Helix 3 surface,AF2_adjacent
+375,H3-H4 loop / Helix 4,AF2_side
+386,Helix 5,Pocket_lining
+394,Helix 5,Pocket_anchor
+400,Helix 6 region,Pocket_second_shell
+411,Helix 6-7 region,Pocket_rim_surface
+447,Helix 8/9 region,Allosteric_dimer_interface
+537,H11-H12 loop,AF2_activation_hotspot
+539,Start of Helix 12,AF2_core

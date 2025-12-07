@@ -1,0 +1,13 @@
+Residue,Helix_or_Region,Functional_Category
+343,Helix 3,Pocket_wall
+346,Helix 3,Pocket_wall
+350,Helix 3,Pocket_wall
+353,Helix 3,Pocket_anchor
+387,Helix 5,Pocket_wall
+388,Helix 5,Pocket_wall
+391,Helix 5,Pocket_wall
+394,Helix 5,Pocket_anchor
+404,Helix 6,Pocket_support
+424,Helix 8,Pocket_support
+524,Helix 11,Pocket_anchor
+525,Helix 11,Pocket_surface
