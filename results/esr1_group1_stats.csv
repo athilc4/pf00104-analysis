@@ -1,0 +1,2 @@
+A_functional_pathogenic,A_functional_not_pathogenic,A_nonfunctional_pathogenic,A_nonfunctional_not_pathogenic,A_odds_ratio,A_p_fisher,B_n_functional,B_n_nonfunctional,B_median_functional,B_median_nonfunctional,B_U_statistic,B_p_value,C_n_pathogenic,C_n_nonpathogenic,C_median_pathogenic,C_median_nonpathogenic,C_U_statistic,C_p_value
+1,11,6,155,2.3484848484848486,0.4010039208961934,12,161,0.247,0.214,1038.0,0.6692352339700809,7,166,0.336,0.215,735.0,0.2369741808260214

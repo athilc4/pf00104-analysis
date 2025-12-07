@@ -1,0 +1,24 @@
+ESR1 LBD Group 1 Analyses (Evolution + Function + Disease)
+======================================================================
+
+A. Fisher exact test: enrichment of pathogenic variants in functional residues
+Contingency table (functional vs pathogenic):
+            pathogenic   not_pathogenic
+functional        1            11
+nonfunctional     6           155
+
+Odds ratio = 2.348
+Fisher exact p-value (two-sided) = 0.401
+
+B. Conservation comparison: functional vs non-functional
+n_functional = 12, n_nonfunctional = 161
+median_conservation_functional = 0.247
+median_conservation_nonfunctional = 0.214
+Mann-Whitney U = 1038.000, p = 0.6692
+
+C. Conservation comparison: pathogenic vs non-pathogenic
+n_pathogenic = 7, n_nonpathogenic = 166
+median_conservation_pathogenic = 0.336
+median_conservation_nonpathogenic = 0.215
+Mann-Whitney U = 735.000, p = 0.237
+
